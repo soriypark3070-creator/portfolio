@@ -1,0 +1,778 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+ul {
+  list-style: none;
+}
+@media (min-width: 1024px) {
+  header > ul {
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+    height: 100%;
+    align-items: center;
+  }
+  header {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100px;
+    color: gray;
+    z-index: 999;
+  }
+  #main {
+    padding-top: 100px;
+    text-align: center;
+    height: 100vh;
+    width: 100%;
+  }
+  #main img {
+    width: 20%;
+  }
+  #main h3 {
+    font-size: 60px;
+    line-height: 100px;
+  }
+  #main span {
+    font-size: 170px;
+  }
+  /*about*/
+  /* INTRO PAGE 기본 */
+  .intro_page {
+    width: 100%;
+    padding: 20px 60px 20px 60px;
+    box-sizing: border-box;
+    width: 1400px;
+    margin: 0px auto;
+  }
+
+  .intro_page .page_title {
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 60px;
+    text-align: left;
+  }
+  .intro_container {
+    max-width: 1890px; /* 원하는 너비 */
+    margin: 0 auto; /* 화면 줄어들 때 함께 움직이게 */
+  }
+
+  /* 메인 래핑 */
+  .intro_wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  /* LEFT PROFILE */
+  .intro_left {
+    width: 22%;
+  }
+
+  .intro_left .my_profile img {
+    width: 80%;
+  }
+
+  .intro_left .my_info {
+    padding: 24px 0;
+    border-top: 1px solid #e9e9e9;
+    border-bottom: 1px solid #e9e9e9;
+    margin-top: 20px;
+  }
+
+  .intro_left .my_info .name {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+
+  .intro_left .my_info p {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #555;
+  }
+
+  /* RIGHT 전체 */
+  .intro_right {
+    width: 72%;
+  }
+
+  /* RIGHT - 공통 요소 */
+  .intro_title {
+    font-size: 16px;
+    font-weight: 600;
+    width: 110px;
+  }
+
+  /* 텍스트 공통 */
+  .intro_date {
+    font-size: 14px;
+    margin-bottom: 4px;
+    color: #777;
+  }
+
+  .intro_info {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  /* EDUCATION + LICENSE 묶음 */
+  .intro_right_top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+  }
+
+  /* EDUCATION */
+  .education {
+    display: flex;
+    width: 55%;
+  }
+
+  .education .intro_content_wrap {
+    margin-bottom: 30px;
+  }
+
+  /* LICENSE */
+  .license {
+    display: flex;
+    width: 40%;
+  }
+
+  .license .intro_content_wrap {
+    margin-bottom: 30px;
+  }
+
+  /* CAREER */
+  .right_career {
+    display: flex;
+    padding: 40px 0;
+    border-top: 1px solid #e9e9e9;
+    border-bottom: 1px solid #e9e9e9;
+    margin-bottom: 50px;
+  }
+  .right_career .intro_title {
+    width: 110px;
+  }
+  .right_career .career_list {
+    display: block; /* 내용 전체를 세로로 */
+  }
+
+  /* USED TOOLS */
+  .right_tools {
+    display: flex;
+  }
+
+  .tool_wrap {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .tool_wrap .intro_content_wrap {
+    width: 45%;
+    margin-bottom: 30px;
+  }
+
+  .tool_category {
+    font-size: 15px;
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+
+  .tools_img img {
+    width: 70px;
+    height: 70px;
+    border-radius: 12px;
+    margin-right: 8px;
+  }
+
+  .gsap_slider {
+    width: 100%;
+    overflow: hidden;
+    background: #fafafa;
+    padding: 20px 0;
+  }
+
+  .gsap_track {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+  }
+
+  .gsap_item {
+    padding: 18px 40px;
+    background: #fff;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  /* 전체 레이아웃 */
+  .contents {
+    padding-top: 100px;
+  }
+
+  .contents_wrap {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+  }
+
+  /* 각 칸 */
+  .contents_wrap .item {
+    width: calc(100% / 4);
+    height: 800px;
+    padding: 40px;
+    position: relative;
+    border-right: 1px solid #dcdcdc;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  .contents_wrap .item:last-child {
+    border-right: none;
+  }
+
+  /* 제목 */
+  .contents_wrap .item .title {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .contents_wrap .item em {
+    font-size: 5rem;
+    font-weight: 600;
+  }
+
+  .contents_wrap .item span {
+    font-size: 1.6rem;
+    font-weight: 600;
+  }
+
+  /* 프로젝트 리스트 */
+  .project_wrap {
+    margin-top: 30px;
+  }
+
+  .project_wrap p {
+    font-size: 1.1rem;
+    margin-bottom: 14px;
+  }
+
+  /* 썸네일 영역 */
+  .thum {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    height: 45%;
+    opacity: 0;
+    z-index: 30;
+    transform: translateX(-250px);
+    transition: opacity 0.9s ease,
+      transform 0.9s cubic-bezier(0.25, 0.6, 0.3, 1);
+    pointer-events: none;
+  }
+
+  .contents_wrap .item:hover .thum {
+    opacity: 1;
+    transform: translateX(0) translateY(0);
+  }
+
+  .thum img,
+  .thum video {
+    height: 100%;
+  }
+
+  /* hover 효과 */
+  .contents_wrap .item:hover {
+    background: #000;
+    color: #fff;
+  }
+
+  .contents_wrap .item:hover .title em,
+  .contents_wrap .item:hover .title span,
+  .contents_wrap .item:hover .project_wrap p {
+    color: #fff;
+  }
+
+  /* 이미지 강조 */
+
+  .thum img {
+    padding-left: 250px;
+    height: auto;
+    width: 80%;
+  }
+
+  /* 3. web design - granhand */
+  .web_wrap {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+  }
+  .web_wrap .text {
+    width: 45%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fdfbf4;
+  }
+  .web_wrap .text .text_wrap {
+    width: calc(100% - 240px);
+    padding-top: 36px;
+  }
+  .web_wrap .text > p:first-child {
+    font-size: 1.125rem;
+    font-weight: 500;
+    color: #393939;
+  }
+  .web_wrap .text h1 {
+    font-size: 3.75rem;
+    font-weight: 700;
+  }
+  .web_wrap .text .info {
+    margin: 46px 0;
+    color: #393939;
+  }
+  .web_wrap .text .info > p {
+    margin-bottom: 12px;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+  }
+  .web_wrap .text .info > p:last-child {
+    margin-bottom: 0;
+  }
+  .web_wrap .text .info > p > span {
+    width: 105px;
+    display: inline-block;
+  }
+  .web_wrap .text .overview {
+    line-height: 1.7;
+    word-break: keep-all;
+    color: #626262;
+  }
+  .web_wrap .text .link {
+    margin-top: 46px;
+    display: flex;
+    justify-content: flex-start;
+  }
+  .web_wrap .text .link > a {
+    display: flex;
+    align-items: center;
+    margin-right: 16px;
+    padding: 10px 16px;
+    border-radius: 30px;
+    border: 1px solid #0c0c0c;
+    transition: background-color 0.5s;
+  }
+  .web_wrap .text .link > a:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  .web_wrap .text .link > a:last-child {
+    margin: 0;
+  }
+  .web_wrap .text .link > a > span {
+    margin-left: 8px;
+    color: #0c0c0c;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-wrap: nowrap;
+  }
+  .web_wrap .text .link > a > span em {
+    font-weight: 400;
+  }
+  /* web-right */
+  .web_wrap .website_link {
+    width: 60%;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+  }
+  .web_wrap .website_link .bg {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+  }
+  .web_wrap .website_link .bg img {
+    height: 100%;
+  }
+  .web_wrap .website_link .bg .shadow {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0, 10));
+    z-index: 50;
+  }
+  .web_wrap .website_link .title_link {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+    padding-top: 320px;
+  }
+  .web_wrap .website_link .title_link h2 {
+    font-size: 5rem;
+    font-weight: 700;
+    color: #fff;
+  }
+  .web_wrap .website_link .title_link > a {
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 500;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    transition: margin-left 0.4s, opacity 0.4s;
+  }
+  .web_wrap .website_link .title_link > a:hover {
+    margin-left: 20px;
+    opacity: 0.8;
+  }
+  .web_wrap .website_link .title_link > a::after {
+    content: "";
+    display: inline-block;
+    background-image: url(../images/go_link.png);
+    margin-top: -10px;
+    margin-left: 6px;
+    background-repeat: no-repeat;
+    width: 200px;
+    height: 17px;
+    background-size: cover;
+  }
+  /* 3. web design - hince */
+  .web2 .text {
+    background-color: #a36d6a;
+  }
+  .web2 .text_wrap > p:first-child,
+  .web2 .text .info {
+    color: #dadada;
+  }
+  .web2 .text h1 {
+    color: #fff;
+  }
+  .web2 .text .overview {
+    color: #dcdcdc;
+  }
+  .web2 .text .link {
+    filter: invert(1);
+    position: relative;
+    z-index: 999999;
+  }
+  .web2 .website_link .bg img {
+    transform: translateY(-28px);
+  }
+
+  /* 4. app design - triplens */
+  #app {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+  }
+  #app #app_bg {
+    text-align: center;
+    background-color: #3474ef;
+    height: 100vh;
+    position: absolute;
+    width: 100vw;
+  }
+  #app #app_bg .eclipse {
+    position: relative;
+    top: 40%;
+    opacity: 0.2;
+    transform: scale(-1.2);
+  }
+  #app #app_bg .eclipse > img {
+    width: 100%;
+  }
+
+  .swiper-slide .app_wrap {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+  }
+  .swiper-slide .app_wrap .thum {
+    position: relative;
+    z-index: 50;
+    width: 55%;
+    left: -20px;
+  }
+  .ux2 .app_wrap .thum {
+    left: 30px;
+  }
+  .swiper-slide .app_wrap .thum > img {
+    width: 100%;
+  }
+  .swiper-slide .app_wrap .text {
+    width: 40%;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    z-index: 50;
+  }
+  .swiper-slide .app_wrap .text .text_wrap {
+    width: calc(100% - 120px);
+    padding-top: 50px;
+  }
+  .swiper-slide .app_wrap .text > p:first-child {
+    font-size: 1.125rem;
+    font-weight: 500;
+    color: #fff;
+  }
+  .swiper-slide .app_wrap .text h1 {
+    height: 60px;
+  }
+  .ux2 > .app_wrap .text h1 {
+    height: 70px;
+  }
+  .swiper-slide .app_wrap .text h1 img {
+    height: 100%;
+  }
+  .swiper-slide .app_wrap .text .info {
+    margin: 36px 0;
+    color: #fff;
+  }
+  .swiper-slide .app_wrap .text .info > p {
+    margin-bottom: 12px;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  .swiper-slide .app_wrap .text .info > p:last-child {
+    margin-bottom: 0;
+  }
+  .swiper-slide .app_wrap .text .info > p .title {
+    width: 20%;
+    display: inline-block;
+    font-weight: 300;
+  }
+  .swiper-slide .app_wrap .text .info > p .txt {
+    width: 80%;
+    word-break: keep-all;
+  }
+  .swiper-slide .app_wrap .text .overview {
+    font-size: 0.875rem;
+    line-height: 1.7;
+    word-break: keep-all;
+    color: #efefef;
+    font-weight: 100;
+  }
+  .swiper-slide .app_wrap .text .link {
+    margin-top: 36px;
+    display: flex;
+    justify-content: flex-start;
+    filter: invert(1);
+  }
+  .swiper-slide .app_wrap .text .link > a {
+    display: flex;
+    align-items: center;
+    margin-right: 16px;
+    padding: 10px 16px;
+    border-radius: 30px;
+    border: 1px solid #0c0c0c;
+    transition: background-color 0.5s;
+  }
+  .swiper-slide .app_wrap .text .link > a:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  .swiper-slide .app_wrap .text .link > a:last-child {
+    margin: 0;
+  }
+  .swiper-slide .app_wrap .text .link > a > span {
+    font-weight: 600;
+    margin-left: 8px;
+    color: #0c0c0c;
+    font-size: 0.875rem;
+  }
+  .swiper-slide .app_wrap .text .link > a > span em {
+    font-weight: 400;
+  }
+  /* 4. app design - triplens */
+  #app {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+  }
+  #app #app_bg {
+    text-align: center;
+    background-color: #3474ef;
+    height: 100vh;
+    position: absolute;
+    width: 100vw;
+  }
+  #app #app_bg .eclipse {
+    position: relative;
+    top: 40%;
+    opacity: 0.2;
+    transform: scale(-1.2);
+  }
+  #app #app_bg .eclipse > img {
+    width: 100%;
+  }
+  #app .ux-slide {
+  }
+  .swiper-slide .app_wrap {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+  }
+  .swiper-slide .app_wrap .thum {
+    position: relative;
+    z-index: 50;
+    width: 55%;
+    left: -20px;
+  }
+  .ux2 .app_wrap .thum {
+    left: 30px;
+  }
+  .swiper-slide .app_wrap .thum > img {
+    width: 100%;
+  }
+  .swiper-slide .app_wrap .text {
+    width: 40%;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    z-index: 50;
+  }
+  .swiper-slide .app_wrap .text .text_wrap {
+    width: calc(100% - 120px);
+    padding-top: 50px;
+  }
+  .swiper-slide .app_wrap .text > p:first-child {
+    font-size: 1.125rem;
+    font-weight: 500;
+    color: #fff;
+  }
+  .swiper-slide .app_wrap .text h1 {
+    height: 60px;
+  }
+  .ux2 > .app_wrap .text h1 {
+    height: 70px;
+  }
+  .swiper-slide .app_wrap .text h1 img {
+    height: 100%;
+  }
+  .swiper-slide .app_wrap .text .info {
+    margin: 36px 0;
+    color: #fff;
+  }
+  .swiper-slide .app_wrap .text .info > p {
+    margin-bottom: 12px;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  .swiper-slide .app_wrap .text .info > p:last-child {
+    margin-bottom: 0;
+  }
+  .swiper-slide .app_wrap .text .info > p .title {
+    width: 20%;
+    display: inline-block;
+    font-weight: 300;
+  }
+  .swiper-slide .app_wrap .text .info > p .txt {
+    width: 80%;
+    word-break: keep-all;
+  }
+  .swiper-slide .app_wrap .text .overview {
+    font-size: 0.875rem;
+    line-height: 1.7;
+    word-break: keep-all;
+    color: #efefef;
+    font-weight: 100;
+  }
+  .swiper-slide .app_wrap .text .link {
+    margin-top: 36px;
+    display: flex;
+    justify-content: flex-start;
+    filter: invert(1);
+  }
+  .swiper-slide .app_wrap .text .link > a {
+    display: flex;
+    align-items: center;
+    margin-right: 16px;
+    padding: 10px 16px;
+    border-radius: 30px;
+    border: 1px solid #0c0c0c;
+    transition: background-color 0.5s;
+  }
+  .swiper-slide .app_wrap .text .link > a:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  .swiper-slide .app_wrap .text .link > a:last-child {
+    margin: 0;
+  }
+  .swiper-slide .app_wrap .text .link > a > span {
+    font-weight: 600;
+    margin-left: 8px;
+    color: #0c0c0c;
+    font-size: 0.875rem;
+  }
+  .swiper-slide .app_wrap .text .link > a > span em {
+    font-weight: 400;
+  }
+  /* graphic */
+  .graphic {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+  .graphic .big_bg {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 99999;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+  }
+  .graphic .big_bg .img {
+    max-width: 30vw;
+    margin: 50px auto;
+    height: 90vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+  .graphic .big_bg .img img {
+    width: 100%;
+  }
+  .graphic .detail {
+    height: 100vh;
+    overflow: hidden;
+    width: 50%;
+    background: url(../project/graphic/detail/milkis_thum.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+  }
+}
